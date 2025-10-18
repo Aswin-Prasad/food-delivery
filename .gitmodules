@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Aswin-Prasad-KP/food-delivery-frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Aswin-Prasad-KP/food-delivery-backend.git
